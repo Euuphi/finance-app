@@ -7,12 +7,14 @@
 		class="text-grey-300 group-[.active]:text-grey-900 group-[.active]:bg-beige-100 group-[.active]:border-green px-7d5 block rounded-r-xl border-l-4 border-transparent py-4 transition-all group-[.minimized]/sidebar:px-6"
 		{href}
 	>
-		<div class="flex items-center gap-5 delay-100 duration-[50ms] group-[.minimized]/sidebar:gap-0">
+		<div
+			class="flex items-center gap-5 transition-all delay-0 duration-[50ms] group-[.minimized]/sidebar:gap-0 group-[.minimized]/sidebar:delay-100"
+		>
 			<span class="[&_svg]:fill-grey-300 group-[.active]:[&_svg]:fill-green">
 				<Icon />
 			</span>
 			<span
-				class="heading-3 inline-block w-44 min-w-0 overflow-hidden transition-all duration-[100ms] group-[.minimized]/sidebar:w-0"
+				class="heading-3 inline-block w-44 min-w-0 overflow-hidden transition-all duration-100 group-[.minimized]/sidebar:w-0 group-[.minimized]/sidebar:delay-0"
 				>{title}</span
 			>
 		</div>
