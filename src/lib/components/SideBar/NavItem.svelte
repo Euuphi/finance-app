@@ -8,13 +8,13 @@
 		{href}
 	>
 		<div
-			class="flex items-center gap-5 transition-all delay-0 duration-[50ms] group-[.minimized]/sidebar:gap-0 group-[.minimized]/sidebar:delay-100"
+			class="flex items-center gap-5 transition-all delay-0 duration-[50ms] group-[.minimized]/sidebar:gap-0 group-[.minimized]/sidebar:delay-150"
 		>
-			<span class="[&_svg]:fill-grey-300 group-[.active]:[&_svg]:fill-green">
+			<span class="[&_svg]:fill-grey-300 group-[.active]:[&_svg]:fill-green transition-all">
 				<Icon />
 			</span>
 			<span
-				class="heading-3 inline-block w-44 min-w-0 overflow-hidden transition-all duration-100 group-[.minimized]/sidebar:w-0 group-[.minimized]/sidebar:delay-0"
+				class="heading-3 inline-block w-44 min-w-0 overflow-hidden transition-all duration-150 group-[.minimized]/sidebar:w-0 group-[.minimized]/sidebar:delay-0"
 				>{title}</span
 			>
 		</div>

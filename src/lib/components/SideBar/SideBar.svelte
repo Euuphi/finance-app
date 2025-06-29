@@ -1,7 +1,7 @@
 <script>
 	import NavMenu from './NavMenu.svelte';
 
-	let minimized = $state(true);
+	let minimized = $state(false);
 
 	function toggleMinimized() {
 		minimized = !minimized;
@@ -16,7 +16,7 @@
 		<div>
 			<div class="relative px-8 py-10">
 				<img
-					class="invisible absolute cursor-none opacity-0 delay-100 group-[.minimized]/sidebar:visible group-[.minimized]/sidebar:cursor-auto group-[.minimized]/sidebar:opacity-100"
+					class="invisible absolute cursor-none opacity-0 delay-150 group-[.minimized]/sidebar:visible group-[.minimized]/sidebar:cursor-auto group-[.minimized]/sidebar:opacity-100"
 					src="/assets/images/logo-small.svg"
 					alt="Finance Logo Small"
 				/>
@@ -34,10 +34,10 @@
 			onclick={toggleMinimized}
 		>
 			<div
-				class="flex h-14 items-center gap-5 transition-all delay-0 duration-[50ms] group-[.minimized]/sidebar:gap-0 group-[.minimized]/sidebar:delay-100"
+				class="flex h-14 items-center gap-5 transition-all delay-0 duration-[50ms] group-[.minimized]/sidebar:gap-0 group-[.minimized]/sidebar:delay-150"
 			>
 				<svg
-					class="fill-grey-300 transition-all group-[.minimized]/sidebar:rotate-180"
+					class="fill-grey-300 transition-all duration-200 group-[.minimized]/sidebar:rotate-180"
 					height="20"
 					viewBox="0 0 20 20"
 					width="20"
@@ -47,7 +47,7 @@
 					/></svg
 				>
 				<span
-					class="heading-3 inline-block w-44 min-w-0 overflow-hidden text-left whitespace-nowrap transition-all duration-100 group-[.minimized]/sidebar:w-0 group-[.minimized]/sidebar:delay-0"
+					class="heading-3 inline-block w-44 min-w-0 overflow-hidden text-left whitespace-nowrap transition-all duration-150 group-[.minimized]/sidebar:w-0 group-[.minimized]/sidebar:delay-0"
 					>Minimize Menu</span
 				>
 			</div>
