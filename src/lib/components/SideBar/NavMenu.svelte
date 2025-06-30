@@ -13,7 +13,7 @@
 		{ title: 'Transactions', Icon: TransactionsIcon, href: '/app/transactions' },
 		{ title: 'Budgets', Icon: BudgetsIcon, href: '/app/budgets' },
 		{ title: 'Pots', Icon: PotsIcon, href: '/app/pots' },
-		{ title: 'Bills', Icon: BillsIcon, href: '/app/bills' }
+		{ title: 'Recurring Bills', Icon: BillsIcon, href: '/app/recurring-bills' }
 	];
 </script>
 

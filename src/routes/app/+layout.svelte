@@ -6,5 +6,5 @@
 
 <div class="bg-beige-100 flex min-h-screen">
 	<SideBar />
-	<div class="bg-beige-100 px-4 py-8 md:p-10">{@render children()}</div>
+	<div class="bg-beige-100 w-full px-4 py-8 md:p-10">{@render children()}</div>
 </div>
