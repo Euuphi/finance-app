@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
 	import NavMenu from './NavMenu.svelte';
 
 	let minimized = $state(false);

@@ -1,5 +1,12 @@
-<script>
-	let { active = false, title, href, Icon } = $props();
+<script lang="ts">
+	import type { Component } from 'svelte';
+
+	let {
+		active = false,
+		title,
+		href,
+		Icon
+	}: { active: boolean; title: string; href: string; Icon: Component } = $props();
 </script>
 
 <li class="group" class:active>

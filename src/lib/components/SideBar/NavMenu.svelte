@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
 	import BillsIcon from '../icons/BillsIcon.svelte';
 	import BudgetsIcon from '../icons/BudgetsIcon.svelte';
 	import OverviewIcon from '../icons/OverviewIcon.svelte';

@@ -1,5 +1,5 @@
-<script>
-	let { dark = false, title, amount } = $props();
+<script lang="ts">
+	let { dark = false, title, amount }: { dark?: boolean; title: string; amount: number } = $props();
 </script>
 
 <div class={['grow rounded-2xl p-6', dark ? 'bg-grey-900 text-white' : 'text-grey-900 bg-white']}>

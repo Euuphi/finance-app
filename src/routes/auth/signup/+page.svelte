@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
 	import SignupForm from '$lib/components/SignupForm.svelte';
 </script>
 
